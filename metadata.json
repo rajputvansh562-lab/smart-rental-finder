@@ -1,0 +1,6 @@
+{
+  "name": "Smart Rental Finder",
+  "description": "AI-powered rental discovery platform for students and working professionals to discover, compare, and find PGs, hostels, and rental rooms near colleges and workplaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
